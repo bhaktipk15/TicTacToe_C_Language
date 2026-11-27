@@ -1,16 +1,11 @@
-CC = gcc
-CFLAGS = -std=c11 -Wall -Wextra -pedantic
-TARGET = tic_tac_toe
-SOURCE = main.c
+CC := gcc
+CFLAGS := -std=c11 -Wall -Wextra -pedantic
+SOURCE := main.c
+TARGET := tic_tac_toe
 
 ifeq ($(OS),Windows_NT)
-TARGET = tic_tac_toe.exe
-RM = del /Q
-else
-TARGET = tic_tac_toe
-RM = rm -f
+TARGET := tic_tac_toe.exe
 endif
-
 
 .PHONY: all clean
 
@@ -20,4 +15,8 @@ $(TARGET): $(SOURCE)
 	$(CC) $(CFLAGS) $(SOURCE) -o $(TARGET)
 
 clean:
-	rm -f $(TARGET) $(TARGET).exe
+ifeq ($(OS),Windows_NT)
+	del /Q $(TARGET)
+else
+	rm -f $(TARGET)
+endif
