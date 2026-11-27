@@ -16,21 +16,19 @@ A simple command-line Tic-Tac-Toe game written in the C programming language. Pl
 
 ## Build and run
 
-From the repository directory, compile the source file:
+From the repository directory compile and run:
+
+On macOS or Linux:
 
 ```bash
 gcc main.c -o tic_tac_toe
-```
-
-Run the game on macOS or Linux:
-
-```bash
 ./tic_tac_toe
 ```
 
-On Windows, run:
+On Windows:
 
 ```bash
+gcc main.c -o tic_tac_toe.exe
 tic_tac_toe.exe
 ```
 
