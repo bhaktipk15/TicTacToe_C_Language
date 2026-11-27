@@ -46,11 +46,13 @@ tic_tac_toe.exe
 ## Example board
 
 ```text
- 1 | 2 | 3
----+---+---
- 4 | 5 | 6
----+---+---
- 7 | 8 | 9
+                | 1 | 2 | 3 |
+                _____________
+
+                | 4 | 5 | 6 |
+                _____________
+
+                | 7 | 8 | 9 |
 ```
 
 The numbers illustrate one common way to label the squares; follow the input format shown by the game when you run it.
