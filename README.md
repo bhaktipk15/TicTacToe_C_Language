@@ -14,10 +14,9 @@ A simple command-line Tic-Tac-Toe game written in the C programming language. Pl
 - A C compiler, such as GCC or Clang
 - A terminal or command prompt
 
-## Build and run
+## Option 1: Build with GCC
 
-From the repository directory compile and run:
-
+From the repository directory, compile and run:
 On macOS or Linux:
 
 ```bash
@@ -30,6 +29,22 @@ On Windows:
 ```bash
 gcc main.c -o tic_tac_toe.exe
 tic_tac_toe.exe
+```
+
+## Option 2: Build with Make
+
+On Windows:
+
+```bash
+make
+tic_tac_toe.exe
+```
+
+On macOS or Linux:
+
+```bash
+make
+./tic_tac_toe
 ```
 
 > If your C source file has a different name, replace `main.c` in the compile command with that filename. The output executable name can also be changed.
@@ -59,6 +74,10 @@ The numbers illustrate one common way to label the squares; follow the input for
 
 ```text
 .
+├── .gitignore
+├── LICENSE
+├── Makefile
+├── README.md
 └── main.c       # C source code for the game
 ```
 
