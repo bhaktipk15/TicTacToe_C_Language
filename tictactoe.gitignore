@@ -1,0 +1,32 @@
+# Compiled executables
+*.exe
+*.out
+tic_tac_toe
+main
+
+# Object and intermediate files
+*.o
+*.obj
+*.a
+*.so
+
+# Build directories
+build/
+dist/
+
+# Debug files
+*.dSYM/
+*.pdb
+*.ilk
+core
+core.*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
