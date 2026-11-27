@@ -70,4 +70,5 @@ Suggestions and improvements are welcome. Feel free to open an issue or submit a
 
 ## License
 
-No license has been specified yet. Please add a license before others reuse, modify, or distribute this project.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
