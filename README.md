@@ -64,7 +64,14 @@ The numbers illustrate one common way to label the squares; follow the input for
 
 ## Contributing
 
-Suggestions and improvements are welcome. Feel free to open an issue or submit a pull request.
+Suggestions and bug reports are welcome. To contribute:
+
+1. Open an issue describing the suggestion or problem.
+2. Fork the repository and create a branch for your change.
+3. Make and test your changes.
+4. Submit a pull request describing what you changed.
+
+For small fixes, you can also open a pull request directly with a clear description.
 
 ## License
 
