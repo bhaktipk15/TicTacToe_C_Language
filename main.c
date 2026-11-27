@@ -1,17 +1,25 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+void clear_screen(void)
+{
+#ifdef _WIN32
+    system("cls");
+#else
+    system("clear");
+#endif
+}
+
 //A tic tac toe game for two players.
 /*1 2 3
  *4 5 6
  *7 8 9*/
-
-char arr[10]={'1','1','2','3','4','5','6','7','8','9'};
+char arr[10]={' ','1','2','3','4','5','6','7','8','9'};
 int i=0,j=1;
 
 void drawboard(void)
 {
-    system("clear");
+    clear_screen();
     printf("\t\tTIC TAC TOE\n\tThis is a two player game.");
     printf("\n\t\tPlayer 1 - X\n\t\tPlayer 2 - Y\n\n");
     printf("\n\t\t");
