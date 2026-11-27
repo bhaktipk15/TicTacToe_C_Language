@@ -67,7 +67,26 @@ int main()
         drawboard();
         if (j%2==0) printf("\nPlayer 2. Enter position number: ");
         else        printf("\nPlayer 1. Enter position number: ");
-        scanf("%d",&pos);
+
+        char input[32];
+
+        if (fgets(input, sizeof input, stdin) == NULL)
+        {
+           continue;
+        }
+
+        char *end;
+        long position = strtol(input, &end, 10);
+
+        if (end == input || *end != '\n') 
+        {
+           pos = 0;
+        } 
+        else 
+        {
+          pos = (int)position;
+        }
+        
         markboard(pos);
         if (checkforwin()==1) 
         {
